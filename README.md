@@ -1,1 +1,58 @@
-# LaporanPRAKTIKUM-1-7
+# 📰 Portal Berita Fajar - Sistem Manajemen Konten Berbasis Web
+
+Selamat datang di repositori **Portal Berita Fajar**. Proyek ini adalah aplikasi web dinamis yang dibangun menggunakan **CodeIgniter 4**, dirancang untuk mengelola publikasi artikel berita secara efisien, terorganisir, dan aman.
+
+## 👤 Identitas Pengembang
+* **Nama:** Fajar Fawwaz Atallah
+* **NIM:** 312410357
+* **Kelas:** TI.24.A4
+* **Program Studi:** Teknik Informatika
+* **Instansi:** Universitas Pelita Bangsa
+
+---
+
+## 🚀 Gambaran Umum Proyek
+Aplikasi ini merupakan hasil dari serangkaian praktikum mata kuliah **Pemrograman Web 2**. Fokus utamanya adalah mengimplementasikan arsitektur **MVC (Model-View-Controller)** untuk membangun fitur CRUD (Create, Read, Update, Delete) yang kompleks, manajemen database relasional, hingga aspek keamanan aplikasi web.
+
+### Stack Teknologi:
+* **Backend:** PHP 8.1+ dengan Framework CodeIgniter 4.
+* **Database:** MySQL (Relasional).
+* **Frontend:** HTML5, CSS3, JavaScript, dan Bootstrap 5 untuk desain responsif.
+* **Tools:** XAMPP, Visual Studio Code, Git, dan Composer.
+
+---
+
+## 🛠️ Riwayat Pengembangan (Modul 1 - 7)
+
+### Fase 1: Arsitektur dan Dasar (Modul 1 - 3)
+* **Modul 1:** Inisialisasi proyek menggunakan Composer, pengaturan konfigurasi `.env`, dan pembersihan struktur bawaan framework untuk memulai pengembangan.
+* **Modul 2:** Implementasi *Template Inheritance*. Saya memisahkan bagian Header, Footer, dan Sidebar ke dalam file tersendiri agar tampilan web konsisten di setiap halaman dan mudah dikelola.
+* **Modul 3:** Perancangan skema database. Membuat tabel `artikel` dan menghubungkannya ke aplikasi melalui Model khusus untuk manajemen data berita.
+
+### Fase 2: Logika Bisnis dan Interaksi (Modul 4 - 5)
+* **Modul 4:** Pengembangan fitur CRUD utama. Pengguna dapat menambah berita baru, melihat daftar berita, mengubah isi berita, dan menghapus berita yang sudah tidak relevan.
+* **Modul 5:** Optimasi antarmuka. Saya menambahkan **Pagination** agar halaman tidak berat saat memuat ratusan data, serta fitur **Pencarian** menggunakan kata kunci judul artikel untuk mempermudah navigasi pengguna.
+
+### Fase 3: Relasi dan Media (Modul 6 - 7)
+* **Modul 6:** Normalisasi Database. Saya menambahkan tabel `kategori` dan menerapkan relasi *One-to-Many*. Di sisi kode, saya menggunakan fungsi `join()` pada Query Builder untuk menggabungkan data tabel artikel dan kategori secara *real-time*.
+* **Modul 7:** Manajemen File. Implementasi fitur unggah gambar (*cover* artikel). Fitur ini dilengkapi dengan validasi file (ekstensi .jpg/.png) untuk menjaga integritas server.
+
+---
+
+## 🛡️ Analisis Keamanan & Eksperimen UTS
+Sebagai bagian dari tugas UTS, proyek ini diuji terhadap serangan **SQL Injection**. 
+
+### 1. Masalah (Vulnerabilitas)
+Tanpa pengamanan, input pencarian sangat rentan disisipi kode berbahaya seperti `' OR '1'='1` yang dapat menyebabkan kebocoran data seluruh database.
+
+### 2. Solusi & Bukti Teknis
+Aplikasi ini menerapkan perlindungan otomatis melalui **Query Builder CodeIgniter 4**. Fitur ini memisahkan antara perintah SQL dan data input pengguna (*Parameter Binding*), sehingga input berbahaya tidak akan pernah dieksekusi sebagai perintah database.
+
+**Cuplikan Kode Pengaman (di `app/Controllers/Artikel.php`):**
+```php
+$data = [
+    'artikel' => $this->artikelModel->select('artikel.*, kategori.nama_kategori')
+        ->join('kategori', 'kategori.id_kategori = artikel.id_kategori', 'left')
+        ->like('artikel.judul', $q) // Fungsi like() ini secara otomatis mensanitasi input $q
+        ->paginate(6, 'artikel'),
+];
