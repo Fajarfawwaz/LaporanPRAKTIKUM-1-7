@@ -56,3 +56,24 @@ $data = [
         ->like('artikel.judul', $q) // Fungsi like() ini secara otomatis mensanitasi input $q
         ->paginate(6, 'artikel'),
 ];
+```
+
+### 3. Hasil Pengecekan Plagiasi
+
+Artikel publikasi terkait eksperimen ini telah melalui uji orisinalitas dengan hasil 0% Plagiarism (100% Unique), membuktikan bahwa seluruh penjelasan dan hasil analisis adalah karya orisinal.
+
+### ⚙️ Instalasi Lokal (Setup)
+
+1. INSTAL FOLDER lab11_ci Pada File Yang Sudah Saya Upload Di File Github
+2. Install Dependensi:
+
+```
+Bash
+composer install
+```
+
+3. Konfigurasi Database:
+
+Buat database portal_berita di phpMyAdmin.
+
+Salin file env menjadi .env dan sesuaikan pengaturan database Anda.
