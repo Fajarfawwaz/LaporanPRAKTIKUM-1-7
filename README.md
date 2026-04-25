@@ -75,5 +75,21 @@ composer install
 3. Konfigurasi Database:
 
 Buat database portal_berita di phpMyAdmin.
+Salin file ```env``` menjadi ```.env``` dan sesuaikan pengaturan database Anda.
 
-Salin file env menjadi .env dan sesuaikan pengaturan database Anda.
+4. Jalankan Aplikasi:
+```
+Bash
+php spark serve
+```
+
+5. Buka di browser: http://localhost:8080
+
+--- 
+
+UNTUK SALINAN CODE PHP.INI SAYA SUDAH MENGUPLOAD PADA GOOGLE DRIVE SILAHKAN DI CEK SAJA DAN TINGGAL PAKAI : 
+https://drive.google.com/drive/folders/1Ykv6ji9g2z9rLGGT300JYbav39uYaoRM?usp=sharing
+
+DAN UNTUK PENJELASAN LEBIH DETAIL DARI MODUL 1 - 5 DI GITHUB BERIKUT : https://github.com/Fajarfawwaz/Praktikum1-5.git
+UNTUK PENJELASAN MODUL 6 DI GITHUB BERIKUT : https://github.com/Fajarfawwaz/LaporanPraktikum_6.git
+UNTUK PENJELASAN MODUL 7 DI GITHUB BERIKUT : https://github.com/Fajarfawwaz/LaporanModul-7.git
