@@ -60,12 +60,8 @@ Artikel publikasi terkait eksperimen ini telah melalui uji orisinalitas dengan h
 ### ⚙️ Instalasi Lokal (Setup)
 
 1. INSTAL FOLDER lab11_ci Pada File Yang Sudah Saya Upload Di File Github
-2. Install Dependensi:
 
-```
-Bash
-composer install
-```
+2. EXTRACK FILE NYA DAN DI LETAKAN PADA FILE XAMPP/HTDOCS
 
 3. Konfigurasi Database:
 
