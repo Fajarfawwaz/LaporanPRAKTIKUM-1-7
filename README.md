@@ -49,14 +49,9 @@ Tanpa pengamanan, input pencarian sangat rentan disisipi kode berbahaya seperti 
 Aplikasi ini menerapkan perlindungan otomatis melalui **Query Builder CodeIgniter 4**. Fitur ini memisahkan antara perintah SQL dan data input pengguna (*Parameter Binding*), sehingga input berbahaya tidak akan pernah dieksekusi sebagai perintah database.
 
 **Cuplikan Kode Pengaman (di `app/Controllers/Artikel.php`):**
-```php
-$data = [
-    'artikel' => $this->artikelModel->select('artikel.*, kategori.nama_kategori')
-        ->join('kategori', 'kategori.id_kategori = artikel.id_kategori', 'left')
-        ->like('artikel.judul', $q) // Fungsi like() ini secara otomatis mensanitasi input $q
-        ->paginate(6, 'artikel'),
-];
-```
+
+<img width="1174" height="632" alt="Screenshot 2026-04-25 131249" src="https://github.com/user-attachments/assets/c11e7f1b-add2-4f06-9d02-29d731ea88bb" />
+
 
 ### 3. Hasil Pengecekan Plagiasi
 
