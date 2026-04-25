@@ -2,7 +2,7 @@
 
 Selamat datang di repositori **Portal Berita Fajar**. Proyek ini adalah aplikasi web dinamis yang dibangun menggunakan **CodeIgniter 4**, dirancang untuk mengelola publikasi artikel berita secara efisien, terorganisir, dan aman.
 
-## 👤 Identitas Pengembang
+## 👤 IDENTITAS PEMBUAT
 * **Nama:** Fajar Fawwaz Atallah
 * **NIM:** 312410357
 * **Kelas:** TI.24.A4
@@ -57,7 +57,9 @@ Aplikasi ini menerapkan perlindungan otomatis melalui **Query Builder CodeIgnite
 
 Artikel publikasi terkait eksperimen ini telah melalui uji orisinalitas dengan hasil 0% Plagiarism (100% Unique), membuktikan bahwa seluruh penjelasan dan hasil analisis adalah karya orisinal.
 
-### ⚙️ Instalasi Lokal (Setup)
+### 4. BERIKUT ADALAH LINK ARTIKEL YANG SUDAH DI PUBLIKASI KE PLATFORM MEDIUM : https://medium.com/@fajarfawwaz350/eksperimen-keamanan-web-mengamankan-portal-berita-dari-serangan-sql-injection-afd6f4b0bfd5
+
+## ⚙️ Instalasi Lokal (Setup)
 
 1. INSTAL FOLDER lab11_ci Pada File Yang Sudah Saya Upload Di File Github
 
